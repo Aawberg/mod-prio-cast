@@ -10,6 +10,7 @@
 #include "GridNotifiersImpl.h"
 #include "ObjectAccessor.h"
 #include "ObjectGuid.h"
+#include "ObjectMgr.h"
 #include "Player.h"
 #include "Spell.h"
 #include "SpellAuras.h"
